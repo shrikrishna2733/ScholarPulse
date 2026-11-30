@@ -1,0 +1,28 @@
+topics:
+- AI agent safety
+- LLM tool use verification
+- automated scientific discovery
+limits:
+  max_papers_per_topic: 5
+  max_papers_per_run: 3
+  max_pdf_size_mb: 15
+  max_llm_calls: 20
+  request_timeout_sec: 20
+  max_steps: 60
+  max_runtime_sec: 300
+  max_blocked_streak: 5
+  retry_attempts: 3
+  retry_base_delay_sec: 1.0
+  min_relevance_score: 0.25
+allowlist:
+  domains:
+  - arxiv.org
+  - export.arxiv.org
+  - semanticscholar.org
+paths:
+  library_dir: library
+  notes_dir: notes
+  logs_dir: logs
+  db_path: scholarpilot.db
+deadline_window_days: 7
+kill_switch: false

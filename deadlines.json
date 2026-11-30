@@ -1,0 +1,25 @@
+{
+  "deadlines": [
+    {
+      "id": "neurips-workshop-camera-ready",
+      "title": "NeurIPS Agent Safety Workshop Camera-Ready",
+      "due_date": "2026-12-01",
+      "category": "conference",
+      "notes": "Finalize evaluation appendix and trace logs."
+    },
+    {
+      "id": "cs294-reading-response",
+      "title": "CS294 Research Seminar Reading Response",
+      "due_date": "2026-12-03",
+      "category": "course",
+      "notes": "Summarize two recent papers on tool-use sandboxing."
+    },
+    {
+      "id": "fellowship-proposal-draft",
+      "title": "AI Safety Fellowship Proposal Draft",
+      "due_date": "2027-01-15",
+      "category": "fellowship",
+      "notes": "Include literature review from ScholarPilot notes."
+    }
+  ]
+}
